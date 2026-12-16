@@ -1,50 +1,66 @@
 # InternTrack – Internship Application Management System
 
-A full-stack web application built using the MERN stack to help students manage and track their internship applications in one place.
+## About My Project
 
-## About the Project
+I developed **InternTrack** as an individual full-stack web development project using the MERN stack.
 
-InternTrack allows students to maintain internship application records, monitor application progress, and organize their job search efficiently.
+While applying for internships, managing company names, job roles, application dates, and interview updates can become difficult. So, I developed this application to help students maintain all their internship application details in one place.
 
-## Features
+Using InternTrack, users can register, log in, add internship applications, update their application status, and track their progress through a dashboard.
 
-- User registration and login
-- Secure password hashing using bcrypt
-- JWT-based authentication
-- Add, view, edit, and delete internship applications
-- Update application status
-- Search applications by company name or job role
-- Filter applications by status
-- Dashboard statistics
-- Form validation and error handling
-- User-specific application records
-- Logout confirmation
+## Technologies I Used
 
-## Technology Stack
+- **Frontend:** React.js, HTML, CSS, JavaScript
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB Atlas
+- **Authentication:** JWT and bcryptjs
+- **API Integration:** Axios
+- **Routing:** React Router
+- **Icons:** Lucide React
+- **Development Tool:** Visual Studio Code
+- **Version Control:** Git and GitHub
 
-| Layer | Technology |
-|---|---|
-| Frontend | React.js, HTML, CSS, JavaScript |
-| Backend | Node.js, Express.js |
-| Database | MongoDB Atlas |
-| Authentication | JWT, bcryptjs |
-| API Requests | Axios |
-| Routing | React Router |
-| Icons | Lucide React |
-| Development Tools | VS Code, Git, GitHub |
+## Features I Implemented
 
-## Project Structure
+1. User registration and login.
+2. Secure password hashing.
+3. JWT-based authentication.
+4. Protected dashboard.
+5. Add new internship applications.
+6. View all saved applications.
+7. Edit application details.
+8. Delete applications.
+9. Update application status.
+10. Search applications by company name or role.
+11. Filter applications by status.
+12. Dashboard statistics.
+13. Form validation and error handling.
+
+## Application Status
+
+- Applied
+- Assessment
+- Interview
+- Selected
+- Rejected
+
+
+
+## Project Folder Structure
 
 ```text
 InternTrack/
+│
 ├── client/
 │   ├── src/
 │   │   ├── api/
 │   │   ├── components/
+│   │   │   └── applications/
 │   │   ├── context/
 │   │   ├── pages/
-│   │   ├── routes/
-│   │   └── App.jsx
+│   │   ├── App.jsx
+│   │   ├── App.css
+│   │   └── index.css
 │   └── package.json
 │
 ├── server/
@@ -53,32 +69,30 @@ InternTrack/
 │   ├── middleware/
 │   ├── models/
 │   ├── routes/
-│   ├── utils/
 │   ├── server.js
-│   ├── .env.example
 │   └── package.json
 │
 ├── .gitignore
 └── README.md
 ```
 
-## Installation and Setup
+## How to Run This Project
 
-### Prerequisites
+### Requirements
 
-- Node.js and npm
+- Node.js
+- npm
 - MongoDB Atlas account
-- Git
 - Visual Studio Code
 
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/AnushaReddy2208/InternTrack.git
 cd InternTrack
 ```
 
-### 2. Setup the backend
+### 2. Start the backend
 
 ```bash
 cd server
@@ -90,18 +104,16 @@ Create a `.env` file inside the server folder:
 ```env
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_secure_secret
+JWT_SECRET=your_secret_key
 ```
 
-Start the backend:
+Run:
 
 ```bash
 npm run dev
 ```
 
-Backend runs at `http://localhost:5000`.
-
-### 3. Setup the frontend
+### 3. Start the frontend
 
 Open another terminal:
 
@@ -111,62 +123,60 @@ npm install
 npm run dev
 ```
 
-Frontend runs at `http://localhost:5173`.
+Open `http://localhost:5173` in your browser.
 
 ## API Endpoints
 
-### Authentication
-
 | Method | Endpoint | Description |
 |---|---|---|
-| POST | `/api/auth/register` | Register a user |
-| POST | `/api/auth/login` | Login a user |
+| POST | /api/auth/register | Register user |
+| POST | /api/auth/login | Login user |
+| POST | /api/applications | Add application |
+| GET | /api/applications | View applications |
+| PUT | /api/applications/:id | Edit application |
+| DELETE | /api/applications/:id | Delete application |
 
-### Internship Applications
+## What I Learned
 
-| Method | Endpoint | Description |
-|---|---|---|
-| POST | `/api/applications` | Add an application |
-| GET | `/api/applications` | Get user applications |
-| PUT | `/api/applications/:id` | Update an application |
-| DELETE | `/api/applications/:id` | Delete an application |
+While developing this project, I got practical experience with:
 
-Application endpoints require a valid JWT Bearer token.
+- Building frontend components using React.
+- Creating REST APIs using Node.js and Express.
+- Connecting MongoDB Atlas with a backend application.
+- Implementing user authentication using JWT.
+- Performing CRUD operations.
+- Connecting frontend and backend using Axios.
+- Debugging errors and testing APIs.
+- Using Git and GitHub to manage my project.
 
-## Security
+## Code0 – Development Assistance
 
-- Passwords are hashed using bcryptjs.
-- JWT authentication protects application routes.
-- Application records are associated with individual users.
-- Environment variables are excluded from Git tracking.
-- Never commit actual database credentials or JWT secrets.
+I also used the Code0 extension in Visual Studio Code during my development process.
 
-## Future Enhancements
+I used it as a coding assistant while working on the project, understanding code, and improving my implementation. I will document the specific activities I completed using Code0.
 
-- Email notifications for interview updates
-- Application deadline reminders
-- Resume management
-- Analytics and application progress charts
-- Cloud deployment
+## Future Improvements
 
-## Development Tools and Contributions
+I would like to improve this project by adding:
 
-### Code0 Activities
+- Email notifications.
+- Internship deadline reminders.
+- Resume upload.
+- Calendar integration.
+- Application progress analytics.
+- Online deployment.
 
-Record 3–5 genuine development activities performed using the Code0 VS Code extension.
+## Project Links
 
-1. [Add actual activity and outcome]
-2. [Add actual activity and outcome]
-3. [Add actual activity and outcome]
+**GitHub Repository:**  
+https://github.com/AnushaReddy2208/InternTrack
 
-Do not list activities that were not performed.
+## My Experience
 
-## Project Status
+Building InternTrack helped me understand how a full-stack web application works in a practical way. I faced different errors during development, especially while connecting the frontend, backend, and database. Solving those errors helped me improve my debugging and development skills.
 
-Core authentication, internship application CRUD operations, search, filtering, validation, and dashboard functionality have been implemented and tested locally.
+I developed this project individually to improve my practical knowledge and prepare for software development opportunities.
 
-Deployment and further improvements are planned.
+---
 
-## Author
-
-Developed as an individual full-stack project for internship and placement preparation.
+**Developed by me as an individual project.**
