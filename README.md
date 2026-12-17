@@ -125,6 +125,19 @@ npm run dev
 
 Open `http://localhost:5173` in your browser.
 
+## 📸 Application Screenshots
+
+### 1. Login Page
+![Login Page](screenshots/login.png)
+
+### 2. Registration Page
+![Registration Page](screenshots/register.png)
+
+### 3. Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 4. Applications List
+![Applications List](screenshots/applications-list.png)
 ## API Endpoints
 
 | Method | Endpoint | Description |
