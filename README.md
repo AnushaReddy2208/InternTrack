@@ -1,121 +1,42 @@
-[[# InternTrack – Internship Application Management System
+# InternTrack – Internship Application Management System
 
-## About My Project
+## About
+InternTrack is a MERN stack web application that helps students manage and track their internship applications in one place.
 
-I developed **InternTrack** as an individual full-stack web development project using the MERN stack.
+## Features
+- User registration and login.
+- JWT authentication.
+- Add, view, edit and delete applications.
+- Track application status.
+- Manage internship applications through a dashboard.
+- MongoDB database integration.
 
-While applying for internships, managing company names, job roles, application dates, and interview updates can become difficult. So, I developed this application to help students maintain all their internship application details in one place.
-
-Using InternTrack, users can register, log in, add internship applications, update their application status, and track their progress through a dashboard.
-
-## Technologies I Used
-
-- **Frontend:** React.js, HTML, CSS, JavaScript
+## Technologies Used
+- **Frontend:** React.js, Vite, HTML, CSS, JavaScript
 - **Backend:** Node.js, Express.js
-- **Database:** MongoDB Atlas
-- **Authentication:** JWT and bcryptjs
-- **API Integration:** Axios
-- **Routing:** React Router
-- **Icons:** Lucide React
-- **Development Tool:** Visual Studio Code
-- **Version Control:** Git and GitHub
+- **Database:** MongoDB Atlas, Mongoose
+- **Authentication:** JWT, bcryptjs
+- **Tools:** VS Code, Git, GitHub, Code0, Vercel
 
-## Features I Implemented
+## Architecture
+React Frontend → Axios → Express.js Backend → MongoDB Database.
 
-1. User registration and login.
-2. Secure password hashing.
-3. JWT-based authentication.
-4. Protected dashboard.
-5. Add new internship applications.
-6. View all saved applications.
-7. Edit application details.
-8. Delete applications.
-9. Update application status.
-10. Search applications by company name or role.
-11. Filter applications by status.
-12. Dashboard statistics.
-13. Form validation and error handling.
-
-## Application Status
-
-- Applied
-- Assessment
-- Interview
-- Selected
-- Rejected
-
-
-
-## Project Folder Structure
-
-```text
-InternTrack/
-│
-├── client/
-│   ├── src/
-│   │   ├── api/
-│   │   ├── components/
-│   │   │   └── applications/
-│   │   ├── context/
-│   │   ├── pages/
-│   │   ├── App.jsx
-│   │   ├── App.css
-│   │   └── index.css
-│   └── package.json
-│
-├── server/
-│   ├── config/
-│   ├── controllers/
-│   ├── middleware/
-│   ├── models/
-│   ├── routes/
-│   ├── server.js
-│   └── package.json
-│
-├── .gitignore
-└── README.md
-```
-
-## How to Run This Project
-
-### Requirements
-
-- Node.js
-- npm
-- MongoDB Atlas account
-- Visual Studio Code
-
-### 1. Clone the repository
+## Installation
 
 ```bash
 git clone https://github.com/AnushaReddy2208/InternTrack.git
 cd InternTrack
 ```
 
-### 2. Start the backend
+Install backend dependencies:
 
 ```bash
 cd server
 npm install
-```
-
-Create a `.env` file inside the server folder:
-
-```env
-PORT=5000
-MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_secret_key
-```
-
-Run:
-
-```bash
 npm run dev
 ```
 
-### 3. Start the frontend
-
-Open another terminal:
+Install frontend dependencies in another terminal:
 
 ```bash
 cd client
@@ -123,77 +44,39 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:5173` in your browser.
+Configure the required environment variables in `.env` files before running the application.
 
-## 📸 Application Screenshots
+## Screenshots
 
-### 1. Login Page
-![Login Page](screenshots/login.png)
+### Login
+![Login](screenshots/login.png)
 
-### 2. Registration Page
-![Registration Page](screenshots/register.png)
+### Registration
+![Register](screenshots/register.png)
 
-### 3. Dashboard
+### Dashboard
 ![Dashboard](screenshots/dashboard.png)
 
-### 4. Applications List
-![Applications List](screenshots/applications-list.png)
-## API Endpoints
-
-| Method | Endpoint | Description |
-|---|---|---|
-| POST | /api/auth/register | Register user |
-| POST | /api/auth/login | Login user |
-| POST | /api/applications | Add application |
-| GET | /api/applications | View applications |
-| PUT | /api/applications/:id | Edit application |
-| DELETE | /api/applications/:id | Delete application |
-
-## What I Learned
-
-While developing this project, I got practical experience with:
-
-- Building frontend components using React.
-- Creating REST APIs using Node.js and Express.
-- Connecting MongoDB Atlas with a backend application.
-- Implementing user authentication using JWT.
-- Performing CRUD operations.
-- Connecting frontend and backend using Axios.
-- Debugging errors and testing APIs.
-- Using Git and GitHub to manage my project.
-
-## Code0 – Development Assistance
-
-I also used the Code0 extension in Visual Studio Code during my development process.
-
-I used it as a coding assistant while working on the project, understanding code, and improving my implementation. I will document the specific activities I completed using Code0.
-
-## Future Improvements
-
-I would like to improve this project by adding:
-
-- Email notifications.
-- Internship deadline reminders.
-- Resume upload.
-- Calendar integration.
-- Application progress analytics.
-- Online deployment.
+### Applications
+![Applications](screenshots/applications-list.png)
 
 ## Project Links
+GitHub: https://github.com/AnushaReddy2208/InternTrack
+- **Live Demo:** Add your Vercel deployment URL.
 
-**GitHub Repository:**  
-https://github.com/AnushaReddy2208/InternTrack
-Live Application:
-https://intern-track-61brnt33m-anusha-432f.vercel.app/
+## AI Development Experience – Code0
 
+Code0 was used as an AI development assistant for:
 
-## My Experience
+1. Understanding project architecture.
+2. Developing React components.
+3. Creating backend APIs.
+4. Understanding authentication.
+5. Debugging and troubleshooting errors.
 
-Building InternTrack helped me understand how a full-stack web application works in a practical way. I faced different errors during development, especially while connecting the frontend, backend, and database. Solving those errors helped me improve my debugging and development skills.
+AI suggestions were reviewed and tested during development.
 
-I developed this project individually to improve my practical knowledge and prepare for software development opportunities.
+## Conclusion
+InternTrack helps students organize internship applications while demonstrating practical full-stack development skills using the MERN stack.
 
----
-
-**Developed by me as an individual project.**
-](https://github.com/AnushaReddy2208/InternTrack)](https://github.com/AnushaReddy2208/InternTrack)
+**Developed as a Full-Stack MERN Project.**
